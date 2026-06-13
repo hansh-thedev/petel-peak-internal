@@ -1,0 +1,9 @@
+
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: garden --default, dark --prefersdark;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
